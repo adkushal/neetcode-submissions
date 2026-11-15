@@ -562,15 +562,14 @@
   },
   "1ada4cbf627c332baaa890647b3f08d47a17c22b339771689692a68d7b384231": {
     "active_recall_prompts": [
-      "What is the optimal data structure or pattern?",
-      "What invariant or base case must be maintained?",
-      "What are the target Time and Space complexities?"
+      "What are the base cases needed to compare two nodes when determining if two binary trees are identical?",
+      "How does the algorithm handle structural asymmetry between the two trees (e.g., one node is None while the other is not)?",
+      "What determines the worst-case space complexity of this recursive solution, and what tree shape triggers it?"
     ],
-    "key_intuition": "Review your implementation below for key invariants and edge cases.",
-    "time_complexity": "See Implementation",
-    "space_complexity": "See Implementation",
-    "category": "Algorithms",
-    "is_fallback": true
+    "key_intuition": "Two binary trees are identical if their root values are equal and their corresponding left and right subtrees are also identical. By simultaneously conducting a Depth-First Search (DFS) on both trees, we enforce value and structural invariants at every step, returning false immediately upon encountering any mismatch.",
+    "time_complexity": "O(N)",
+    "space_complexity": "O(H)",
+    "category": "Trees"
   },
   "f989f007397c9863cc8510c61ff5425a05d3a9b9c9e90ecd64f89eb33ced5e79": {
     "active_recall_prompts": [
