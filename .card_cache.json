@@ -1835,5 +1835,16 @@
     "time_complexity": "O(N log N)",
     "space_complexity": "O(N)",
     "category": "Arrays & Hashing"
+  },
+  "d1eeb2ddd15ca4148924481695a9708b2a042b3071340d1564f682a125c58b59": {
+    "active_recall_prompts": [
+      "What early-exit condition can immediately determine if two strings cannot be anagrams without iterating through them?",
+      "How does decrementing frequency counts and deleting keys when they hit zero maintain the invariant during the second string's traversal?",
+      "What is the space complexity trade-off if the problem constraints expand from 26 lowercase ASCII characters to full Unicode?"
+    ],
+    "key_intuition": "An anagram requires two strings to have identical length and identical character frequencies. By incrementing counts for the first string and decrementing for the second string using a hash map, any missing key or leftover non-zero frequency proves the strings are not anagrams.",
+    "time_complexity": "O(N)",
+    "space_complexity": "O(1)",
+    "category": "Arrays & Hashing"
   }
 }
