@@ -1824,5 +1824,16 @@
     "time_complexity": "O(R * C)",
     "space_complexity": "O(R * C)",
     "category": "Graphs"
+  },
+  "b5381e1d1d113b37579bd3502e3ee5fa707083f3217e9d10bdf8f4a40b97645a": {
+    "active_recall_prompts": [
+      "What underlying algorithm powers Python's built-in `list.sort()`, and what are its worst-case time and space complexity guarantees?",
+      "How does `list.sort()` differ from the `sorted()` built-in function in terms of memory usage and return value?",
+      "How does Python's default lexicographical string comparison handle ASCII/Unicode ordering (e.g., uppercase vs. lowercase characters)?"
+    ],
+    "key_intuition": "Python's `list.sort()` method uses Timsort, a hybrid, stable sorting algorithm combining merge sort and insertion sort designed to exploit pre-existing order in real-world data. It mutates the list in-place to maintain the invariant that for every valid index `i`, `array[i] <= array[i + 1]`.",
+    "time_complexity": "O(N log N)",
+    "space_complexity": "O(N)",
+    "category": "Arrays & Hashing"
   }
 }
