@@ -1890,5 +1890,16 @@
     "time_complexity": "O(N)",
     "space_complexity": "O(N)",
     "category": "Arrays & Hashing"
+  },
+  "22a3252f72305ed93cdc1f664a389d6858cce8baa6fce5951c3be65506941c9d": {
+    "active_recall_prompts": [
+      "Why are the frequency counts negated when storing them in the hash map and min-heap?",
+      "How does pushing all unique elements into the heap impact time complexity compared to maintaining a heap fixed at size k?",
+      "What alternative algorithm (e.g., Bucket Sort) can solve this problem in O(N) linear time complexity?"
+    ],
+    "key_intuition": "The algorithm counts the frequency of each unique number using a hash map and uses a heap to easily access elements with the highest frequencies. By negating the frequencies, Python's native min-heap functions as a max-heap, enabling direct extraction of the top k most frequent elements.",
+    "time_complexity": "O(N log N)",
+    "space_complexity": "O(N)",
+    "category": "Heap / Priority Queue"
   }
 }
