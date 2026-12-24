@@ -1879,5 +1879,16 @@
     "time_complexity": "O(N * K)",
     "space_complexity": "O(N * K)",
     "category": "Arrays & Hashing"
+  },
+  "dd8379ab89c54702df50bfe1a53307b5202811a86ec8d375d7f7f4849e180f1b": {
+    "active_recall_prompts": [
+      "Why can we use bucket sort here to achieve O(N) time complexity instead of using a Min-Heap which takes O(N log K)?",
+      "What determines the size of the buckets array, and why is its length set to `len(nums) + 1`?",
+      "How does the algorithm handle cases where multiple elements have the exact same frequency?"
+    ],
+    "key_intuition": "Since the maximum frequency of any element cannot exceed the total count of numbers N, we can use bucket sort where the index represents the frequency. By populating these frequency buckets and iterating backwards from the highest possible frequency to the lowest, we can gather the top K elements in strictly linear time.",
+    "time_complexity": "O(N)",
+    "space_complexity": "O(N)",
+    "category": "Arrays & Hashing"
   }
 }
