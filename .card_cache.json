@@ -1868,5 +1868,16 @@
     "time_complexity": "O(N * K log K)",
     "space_complexity": "O(N * K)",
     "category": "Arrays & Hashing"
+  },
+  "8c62a5e76e69b324e65c7aba0826ab444da9ea6097327fe9229f9e098c6dbe17": {
+    "active_recall_prompts": [
+      "Why must the 26-element character count list be converted into a tuple before using it as a key in the hash map?",
+      "How does using a fixed-size character frequency count key improve time complexity compared to sorting each string?",
+      "What potential issues or modifications arise if the input strings contain Unicode characters instead of lowercase English letters?"
+    ],
+    "key_intuition": "Anagrams are defined by having identical character frequencies regardless of character order. By representing each string's character counts as an immutable 26-element tuple, all anagrams hash to the same key in a hash map, allowing them to be grouped efficiently.",
+    "time_complexity": "O(N * K)",
+    "space_complexity": "O(N * K)",
+    "category": "Arrays & Hashing"
   }
 }
