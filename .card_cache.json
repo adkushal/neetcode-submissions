@@ -1846,5 +1846,16 @@
     "time_complexity": "O(N)",
     "space_complexity": "O(1)",
     "category": "Arrays & Hashing"
+  },
+  "98fd52e44d7a5bcc2dc10fafe89d3c8065d0e60939f3aa78525b454b00f66d2e": {
+    "category": "Arrays & Hashing",
+    "time_complexity": "O(N)",
+    "space_complexity": "O(N)",
+    "key_intuition": "By storing previously seen numbers and their indices in a hash map, we transform the search for a matching pair (where a + b = target) into a constant-time lookup for the complement (diff = target - num). The single-pass approach ensures we check if a matching complement was already processed before inserting the current number, preventing an element from matching with itself.",
+    "active_recall_prompts": [
+      "What mathematical relationship allows us to replace a nested loop search with a hash map lookup?",
+      "Why does inserting elements into the hash map during the iteration (single-pass) correctly handle duplicate values in the input array?",
+      "How would the optimal approach change in terms of time and space complexity if the input array were already sorted?"
+    ]
   }
 }
