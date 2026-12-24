@@ -1857,5 +1857,16 @@
       "Why does inserting elements into the hash map during the iteration (single-pass) correctly handle duplicate values in the input array?",
       "How would the optimal approach change in terms of time and space complexity if the input array were already sorted?"
     ]
+  },
+  "21eea74b5b0e6209070938a1fd284c6172dc0f79b9cb91582b9c17cf0eaa6df0": {
+    "active_recall_prompts": [
+      "What property defines an anagram, and how can we create a normalized representation of a string to use as a hashmap key?",
+      "Why can't a raw Python list returned by `sorted()` be directly used as a dictionary key, and how is it made hashable?",
+      "How would the time complexity change if we used a character frequency count array/tuple instead of string sorting as the hashmap key?"
+    ],
+    "key_intuition": "All anagrams share the exact same character composition, meaning they transform into identical strings when their characters are sorted. Using this sorted string as a unique hashmap key allows us to group all matching anagrams together efficiently.",
+    "time_complexity": "O(N * K log K)",
+    "space_complexity": "O(N * K)",
+    "category": "Arrays & Hashing"
   }
 }
