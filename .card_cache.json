@@ -1901,5 +1901,16 @@
     "time_complexity": "O(N log N)",
     "space_complexity": "O(N)",
     "category": "Heap / Priority Queue"
+  },
+  "523fb41bce80059445c6e875f6901d13861d13c356bae25234b5fe3bf01401b7": {
+    "active_recall_prompts": [
+      "How does encoding all string lengths as a prefix separated by a special delimiter (`#`) avoid collision with arbitrary characters inside the input strings?",
+      "What edge case occurs when decoding an empty input list (`[]`) vs. a list containing an empty string (`[\"\"]`) in this implementation?",
+      "How does the algorithm maintain the invariant that variable-length substrings can be sliced accurately without escaping special characters?"
+    ],
+    "key_intuition": "The core trick is using length-prefix metadata upfront to determine exact character boundaries without relying on delimiters inside the actual content. By formatting the prefix as a list of lengths (e.g., `4,4#`) followed by the raw concatenated strings, the decoder can slice the exact number of bytes per string, rendering special/delimiter characters within strings completely harmless.",
+    "time_complexity": "O(N)",
+    "space_complexity": "O(N)",
+    "category": "Arrays & Hashing"
   }
 }
