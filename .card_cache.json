@@ -1912,5 +1912,16 @@
     "time_complexity": "O(N)",
     "space_complexity": "O(N)",
     "category": "Arrays & Hashing"
+  },
+  "09743999f3dc7b37d9d04b259e2a0c1a12e85e9d7918ff753e6a35afe8195845": {
+    "active_recall_prompts": [
+      "How can the product of all elements except nums[i] be decomposed into separate prefix and suffix subproblems?",
+      "Why does constructing prefix and suffix arrays avoid division-by-zero errors when zeros are present in the input array?",
+      "How can you optimize this O(N) extra space solution down to O(1) extra space (excluding the output array)?"
+    ],
+    "key_intuition": "The product of all elements except the element at index i is equal to the product of all elements before i multiplied by the product of all elements after i. By maintaining cumulative prefix products from the left and suffix products from the right, we can compute the result for each index in O(1) time without using the division operator.",
+    "time_complexity": "O(N)",
+    "space_complexity": "O(N)",
+    "category": "Arrays & Hashing"
   }
 }
