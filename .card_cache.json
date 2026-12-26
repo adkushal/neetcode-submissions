@@ -1923,5 +1923,27 @@
     "time_complexity": "O(N)",
     "space_complexity": "O(N)",
     "category": "Arrays & Hashing"
+  },
+  "323e53eda726ca97c408177cb126e94f759c02e3e7679bd507a4094a91ad6c1e": {
+    "active_recall_prompts": [
+      "How do we ensure that checking for continuous sequences does not degrade the overall time complexity to O(N^2)?",
+      "Why is checking if `num - 1` exists in the set a crucial condition before starting the inner `while` loop?",
+      "How does the algorithm naturally handle duplicate values in the input array?"
+    ],
+    "key_intuition": "By storing all numbers in a HashSet, we can achieve O(1) lookups. To maintain linear runtime, we only start building a consecutive sequence if the current number is the beginning of a sequence (i.e., `num - 1` is not present in the set), ensuring each element is visited at most twice.",
+    "time_complexity": "O(N)",
+    "space_complexity": "O(N)",
+    "category": "Arrays & Hashing"
+  },
+  "aae6fbb14536ee0fa8a9da78cc31ff1260ab406efdb6ac42cee253f88bd7539a": {
+    "active_recall_prompts": [
+      "How do we ensure that sequence lengths are calculated in O(N) total time rather than O(N^2)?",
+      "What specific condition identifies a number as the starting element of a consecutive sequence?",
+      "How does using a Hash Set implicitly handle duplicate values and edge cases like an empty input array?"
+    ],
+    "key_intuition": "By storing all elements in a hash set, we enable O(1) existence checks. To achieve linear time overall, we only initiate a sequence expansion if `num - 1` is absent from the set, ensuring every consecutive sequence is traversed at most once from its true starting element.",
+    "time_complexity": "O(N)",
+    "space_complexity": "O(N)",
+    "category": "Arrays & Hashing"
   }
 }
